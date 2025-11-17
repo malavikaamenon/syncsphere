@@ -1,0 +1,33 @@
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist
+build
+.cache
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# Uploads
+uploads
+server/uploads
+client/uploads
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Logs
+logs
+*.log
+logs/*
+
